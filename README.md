@@ -7,6 +7,12 @@ Welcome to my portfolio! This repository showcases my practical skills as a Virt
 ## 🛠️ Tools Used
 * **Claude AI** - Business concept ideation and Reels script creation
 * **Canva** - Visual branding and content layout setup
+  ## 🛠️ Alat yang Digunakan
+* **Claude AI** - Ideasi konsep bisnis dan pembuatan skrip Reels
+* **Canva** - Pengaturan branding visual dan tata letak konten
+* **Trello** - [Klik untuk melihat Papan Kerja Trello KUlturPace](https://trello.com/b/V0uhHzog/kulturpace-budget-20-juta)
+
+
 
 ## 📈 What I Did in This Project
 1. **Business Concept Design:** Structured the operational workflows, staff budgeting, and scheduling for a local coffee shop brand named "KUlturPace".

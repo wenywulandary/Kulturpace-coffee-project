@@ -14,3 +14,4 @@ Welcome to my portfolio! This repository showcases my practical skills as a Virt
 
 ---
 *This project highlights my ability to research, plan, and utilize AI tools to assist digital entrepreneurs.*
+![Logo KUlturPace](IMG-20261207-WA0000.jpg)
